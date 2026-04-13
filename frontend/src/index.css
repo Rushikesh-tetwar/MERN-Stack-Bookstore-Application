@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-dark: hsl(0 0% 0%);
+  --color-bg: hsla(0, 0%, 7%, 0.893);
+  --color-bg-light: hsl(0 0% 14%);
+  --color-borderCol: hsl(0 0% 18.82%);
+  --color-ImpText: hsl(0 0% 70%);
+  --color-MostImpText: hsl(0 0% 95%);
+  --shadow-premium: inset -10px -10px 100px oklch(28.9% 0.154 211.53);
+}
